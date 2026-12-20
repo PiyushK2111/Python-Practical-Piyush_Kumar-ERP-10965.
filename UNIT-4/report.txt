@@ -1,0 +1,16 @@
+===== SERVER LOG ANALYSIS REPORT =====
+Total Lines: 20
+Total Words: 112
+Total Characters: 876
+
+===== SEVERITY COUNTS =====
+INFO: 11
+WARNING: 4
+ERROR: 5
+
+===== TOP 5 FREQUENT WORDS =====
+2026-12-18 : 20
+INFO : 11
+ERROR : 5
+Server : 4
+WARNING : 4
